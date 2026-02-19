@@ -287,8 +287,9 @@ sar-generator/
 
 ## 👥 Team
 
-[Add your team member names and roles here]
-
+Aditya Rana
+Nitish Sahu
+Palash Sahuji
 ---
 
 ## 📄 License
@@ -308,7 +309,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📧 Contact
 
-For questions or feedback: [Add contact email]
+For questions or feedback: manthansali2707@gmail.com
 
 ---
 
